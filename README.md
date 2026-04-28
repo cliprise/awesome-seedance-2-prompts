@@ -27,6 +27,24 @@ This repository is built for creators, marketers, agencies, e-commerce teams, AI
 
 ---
 
+<!-- CLIPRISE_LINKING_START -->
+## Related Cliprise GitHub resources
+
+- [Best AI video generator resources](https://github.com/cliprise/best-ai-video-generator-resources) - comparison frameworks, cost signals, and workflow starters for AI video generation.
+- [Awesome image-to-video prompts](https://github.com/cliprise/awesome-image-to-video-prompts) - still-to-motion workflows, camera language, and source-frame discipline.
+- [Awesome AI video generator prompts](https://github.com/cliprise/awesome-ai-video-generator-prompts) - prompt systems for text-to-video and multi-step video workflows.
+- [Awesome AI music video prompts](https://github.com/cliprise/awesome-ai-music-video-prompts) - visualizers, lyric-forward motion, and release creative prompts.
+- [Awesome HappyHorse AI video prompts](https://github.com/cliprise/awesome-happyhorse-ai-video-prompts) - video-specific prompt paths next to HappyHorse-style workflows.
+<!-- CLIPRISE_LINKING_END -->
+
+<!-- CLIPRISE_FURTHER_READING_START -->
+## Further reading from Cliprise
+
+- [Seedance 2.0 guide (Medium)](https://medium.com/@cliprise/seedance-2-0-guide-the-complete-tutorial-for-bytedances-multimodal-ai-video-model-2026-fbad74a8c6f9)
+- [Multi-model AI platforms (LinkedIn)](https://www.linkedin.com/pulse/multi-model-ai-platform-2026-why-single-model-tools-becoming-windf)
+
+<!-- CLIPRISE_FURTHER_READING_END -->
+
 ## What this repository is
 
 This repository is a practical prompt and workflow hub for users searching for:
